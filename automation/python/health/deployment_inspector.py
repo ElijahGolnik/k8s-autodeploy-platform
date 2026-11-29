@@ -30,8 +30,6 @@ def inspect_deployments():
         _request_timeout=15
     )
 
-
-
     results = []
     
     for i in deployment.items:
@@ -41,6 +39,19 @@ def inspect_deployments():
         results.append(item)
         
     return results
+
+def run():
+
+    try:
+        return main()
+
+    except ApiException as error:
+        print(f"Kubernetes API error: {error}", file=sys.stderr)
+        return 2
+
+    except Exception as error:
+        print(f"Unexpected error: {error}", file=sys.stderr)
+        return 2
 
 
 # Displays the health in a text readable report
@@ -94,15 +105,5 @@ def main():
 
     return 1 if any(not item["healthy"] for item in results) else 0
 
-
 if __name__ == "__main__":
-    try:
-        sys.exit(main())
-
-    except ApiException as error:
-        print(f"Kubernetes API error: {error}", file=sys.stderr)
-        sys.exit(2)
-
-    except Exception as error:
-        print(f"Unexpected error: {error}", file=sys.stderr)
-        sys.exit(2)
+    sys.exit(run())
