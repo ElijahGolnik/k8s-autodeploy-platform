@@ -1,24 +1,24 @@
 ﻿### k8s-autodeploy-platform
  
 ## 1. Advanced Core infrastructure
-* [] Implement Automatic Python Tests into Kubernetes Workflow
-* [] Improve Python Code Quality
-* [] Improve myself at self-writing scripts
+* [ ] Implement Automatic Python Tests into Kubernetes Workflow
+* [ ] Improve Python Code Quality
+* [ ] Improve myself at self-writing scripts
 
 ## 2. Networking and Services
 * [x] Implement Traefik to handle load balancing throughout network
-* [] Maintain a localized cloud infrastructure
-* [] Validate that the AWS Emulator is able to interact with deployment
+* [ ] Maintain a localized cloud infrastructure
+* [ ] Validate that the AWS Emulator is able to interact with deployment
 
 ## 3. CI/CD Pipeline Implementation
 * [x] Deploy a working pipeline that never resets the network path no matter if Docker and Kubernetes were closed
-* [] Deploy a working pipeline to a cloud registry
-* [] Introduce Prometheus and Grafana
+* [ ] Deploy a working pipeline to a cloud registry
+* [ ] Introduce Prometheus and Grafana
 
 ## 4. Production Readiness
-* [] Implementing Terraform
+* [ ] Implementing Terraform
 * [x] Create a Kubernetes Inspector that checks for errors before deployment
-* [] Implement Go Kubernetes CLI
+* [ ] Implement Go Kubernetes CLI
 
 ## 5. Advanced Automation
 * [x] Use Python logic and scripts to automate the internal processes of the pipeline and its health

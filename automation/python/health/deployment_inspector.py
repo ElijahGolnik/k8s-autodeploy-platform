@@ -2,7 +2,6 @@ import argparse
 import json
 import sys
 
-
 from kubernetes import client, config
 from kubernetes.client.exceptions import ApiException
 
@@ -49,7 +48,7 @@ def run():
         print(f"Kubernetes API error: {error}", file=sys.stderr)
         return 2
 
-    except Exception as error:
+    except Exception as error: # noqa: BLE001
         print(f"Unexpected error: {error}", file=sys.stderr)
         return 2
 
